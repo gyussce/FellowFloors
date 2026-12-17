@@ -113,8 +113,11 @@ const CATEGORIES = [
    same headcount. Earlier awards may retain the rules used when posted.
    ------------------------------------------------------------------ */
 const AWARDS = [
-  // Dec 16 — Six approved resident nominations from the Fall 2026 form.
-  // One 10-point award per student; public notes omit resident identities.
+  // Dec 16 — Seven approved resident nominations from the Fall 2026 form.
+  // One student earned two awards for separate performances; public notes
+  // omit resident identities.
+  { date: "2026-12-16", floor: 10, cat: "nominations", pts: 10, place: null,
+    note: "Resident nomination — November campus performance" },
   { date: "2026-12-16", floor: 8, cat: "nominations", pts: 10, place: null,
     note: "Resident nomination — music ensemble achievement" },
   { date: "2026-12-16", floor: 7, cat: "nominations", pts: 10, place: null,
@@ -126,7 +129,7 @@ const AWARDS = [
   { date: "2026-12-16", floor: 10, cat: "nominations", pts: 10, place: null,
     note: "Resident nomination — exam achievement" },
   { date: "2026-12-16", floor: 10, cat: "nominations", pts: 10, place: null,
-    note: "Resident nomination — campus performance" },
+    note: "Resident nomination — October campus performance" },
 
   // Dec 16 — iConvo round 2 counts supplied by Abo. Placement uses the
   // completed share of each Honors floor's roster (floors 6–12).
