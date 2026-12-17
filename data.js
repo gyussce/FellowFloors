@@ -113,6 +113,23 @@ const CATEGORIES = [
    same headcount. Earlier awards may retain the rules used when posted.
    ------------------------------------------------------------------ */
 const AWARDS = [
+  // Dec 16 — iConvo round 2 counts supplied by Abo. Placement uses the
+  // completed share of each Honors floor's roster (floors 6–12).
+  { date: "2026-12-16", floor: 8, cat: "iconvos", pts: 63, place: 1, reached: 48,
+    note: "iConvos 2 — 48 completed + 15 bonus points; 1st place" },
+  { date: "2026-12-16", floor: 7, cat: "iconvos", pts: 58, place: 2, reached: 48,
+    note: "iConvos 2 — 48 completed + 10 bonus points; 2nd place" },
+  { date: "2026-12-16", floor: 9, cat: "iconvos", pts: 49, place: 3, reached: 44,
+    note: "iConvos 2 — 44 completed + 5 bonus points; 3rd place" },
+  { date: "2026-12-16", floor: 12, cat: "iconvos", pts: 42, place: 4, reached: 42,
+    note: "iConvos 2 — 42 completed + 0 bonus points; 4th place" },
+  { date: "2026-12-16", floor: 6, cat: "iconvos", pts: 43, place: 5, reached: 43,
+    note: "iConvos 2 — 43 completed + 0 bonus points; 5th place" },
+  { date: "2026-12-16", floor: 11, cat: "iconvos", pts: 41, place: 6, reached: 41,
+    note: "iConvos 2 — 41 completed + 0 bonus points; 6th place" },
+  { date: "2026-12-16", floor: 10, cat: "iconvos", pts: 38, place: 7, reached: 38,
+    note: "iConvos 2 — 38 completed + 0 bonus points; 7th place" },
+
   // Nov 16–Dec 16 Roompact audit: 35 Wardall, Honors LLC and ISR listings checked.
   // One point per unique Wardall 6–12 resident; RAs excluded.
   // Floor closing meetings count only their own residents. Music Social and
